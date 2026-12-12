@@ -1,8 +1,0 @@
-{
-  "app" : {
-    "id" : 103,
-    "runtime" : {
-      "debugging" : true
-    }
-  }
-}
