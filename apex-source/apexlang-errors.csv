@@ -1,0 +1,989 @@
+File,Line,Error
+apex-source/pages/p00002-sac-chamados-search.apx,1,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,5,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,8,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,9,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,11,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,12,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,15,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,16,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,17,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,20,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,22,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,23,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,26,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,27,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,30,token recognition error at: '#DEFAULT#\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,31,token recognition error at: 't-BreadcrumbRegion--useBreadcrumbTitle\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,32,token recognition error at: ']\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,33,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,34,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,37,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,38,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,39,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,40,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,43,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,47,token recognition error at: '```sql\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,48,"token recognition error at: 'SELECT id,\r\n'"
+apex-source/pages/p00002-sac-chamados-search.apx,49,"token recognition error at: 'cliente_nome,\r\n'"
+apex-source/pages/p00002-sac-chamados-search.apx,50,"token recognition error at: 'categoria,\r\n'"
+apex-source/pages/p00002-sac-chamados-search.apx,51,"token recognition error at: 'resumo_ia,\r\n'"
+apex-source/pages/p00002-sac-chamados-search.apx,52,token recognition error at: 'CASE UPPER(sentimento)\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,53,token recognition error at: 'WHEN 'IRRITADO' T'
+apex-source/pages/p00002-sac-chamados-search.apx,53,token recognition error at: 'HEN 'IRRITADO'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,54,token recognition error at: 'WHEN 'POSITIVO' T'
+apex-source/pages/p00002-sac-chamados-search.apx,54,token recognition error at: 'HEN 'POSITIVO'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,55,token recognition error at: 'WHEN 'NEUTRO' T'
+apex-source/pages/p00002-sac-chamados-search.apx,55,token recognition error at: 'HEN 'NEUTRO'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,56,token recognition error at: 'ELSE 'NÃO C'
+apex-source/pages/p00002-sac-chamados-search.apx,56,token recognition error at: 'LASSIFICADO'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,57,token recognition error at: 'END AS s'
+apex-source/pages/p00002-sac-chamados-search.apx,57,"token recognition error at: 'entimento,\r\n'"
+apex-source/pages/p00002-sac-chamados-search.apx,58,token recognition error at: 'CASE UPPER(sentimento)\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,59,token recognition error at: 'WHEN 'IRRITADO' T'
+apex-source/pages/p00002-sac-chamados-search.apx,59,token recognition error at: 'HEN 'u-danger'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,60,token recognition error at: 'WHEN 'POSITIVO' T'
+apex-source/pages/p00002-sac-chamados-search.apx,60,token recognition error at: 'HEN 'u-success'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,61,token recognition error at: 'ELSE 'u-warning'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,62,token recognition error at: 'END AS s'
+apex-source/pages/p00002-sac-chamados-search.apx,62,"token recognition error at: 'entimento_css,\r\n'"
+apex-source/pages/p00002-sac-chamados-search.apx,63,token recognition error at: 'CASE UPPER(urgencia)\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,64,token recognition error at: 'WHEN 'CRITICA' T'
+apex-source/pages/p00002-sac-chamados-search.apx,64,token recognition error at: 'HEN 'CRITICA'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,65,token recognition error at: 'WHEN 'ALTA' T'
+apex-source/pages/p00002-sac-chamados-search.apx,65,token recognition error at: 'HEN 'ALTA'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,66,token recognition error at: 'WHEN 'MEDIA' T'
+apex-source/pages/p00002-sac-chamados-search.apx,66,token recognition error at: 'HEN 'MEDIA'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,67,token recognition error at: 'WHEN 'BAIXA' T'
+apex-source/pages/p00002-sac-chamados-search.apx,67,token recognition error at: 'HEN 'BAIXA'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,68,token recognition error at: 'ELSE 'NÃO C'
+apex-source/pages/p00002-sac-chamados-search.apx,68,token recognition error at: 'LASSIFICADA'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,69,token recognition error at: 'END AS u'
+apex-source/pages/p00002-sac-chamados-search.apx,69,"token recognition error at: 'rgencia,\r\n'"
+apex-source/pages/p00002-sac-chamados-search.apx,70,token recognition error at: 'CASE UPPER(urgencia)\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,71,token recognition error at: 'WHEN 'CRITICA' T'
+apex-source/pages/p00002-sac-chamados-search.apx,71,token recognition error at: 'HEN 'u-danger'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,72,token recognition error at: 'WHEN 'ALTA' T'
+apex-source/pages/p00002-sac-chamados-search.apx,72,token recognition error at: 'HEN 'u-warning'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,73,token recognition error at: 'WHEN 'MEDIA' T'
+apex-source/pages/p00002-sac-chamados-search.apx,73,token recognition error at: 'HEN 'u-info'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,74,token recognition error at: 'WHEN 'BAIXA' T'
+apex-source/pages/p00002-sac-chamados-search.apx,74,token recognition error at: 'HEN 'u-normal'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,75,token recognition error at: 'ELSE 'u-normal'\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,76,token recognition error at: 'END AS u'
+apex-source/pages/p00002-sac-chamados-search.apx,76,"token recognition error at: 'rgencia_css,\r\n'"
+apex-source/pages/p00002-sac-chamados-search.apx,77,token recognition error at: 'TO_CHAR(sla_horas) || ''
+apex-source/pages/p00002-sac-chamados-search.apx,77,token recognition error at: 'h' '
+apex-source/pages/p00002-sac-chamados-search.apx,77,"token recognition error at: 'AS sla,\r\n'"
+apex-source/pages/p00002-sac-chamados-search.apx,78,"token recognition error at: 'status,\r\n'"
+apex-source/pages/p00002-sac-chamados-search.apx,79,token recognition error at: 'data_criacao\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,80,token recognition error at: 'FROM sac_chamados\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,81,token recognition error at: 'ORDER BY C'
+apex-source/pages/p00002-sac-chamados-search.apx,81,token recognition error at: 'ASE status W'
+apex-source/pages/p00002-sac-chamados-search.apx,81,token recognition error at: 'HEN 'ABERTO' T'
+apex-source/pages/p00002-sac-chamados-search.apx,81,token recognition error at: 'HEN 1 E'
+apex-source/pages/p00002-sac-chamados-search.apx,81,token recognition error at: 'LSE 2 E'
+apex-source/pages/p00002-sac-chamados-search.apx,81,"token recognition error at: 'ND,\r\n'"
+apex-source/pages/p00002-sac-chamados-search.apx,82,"token recognition error at: 'sla_horas ASC,\r\n'"
+apex-source/pages/p00002-sac-chamados-search.apx,83,token recognition error at: 'data_criacao ASC\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,84,token recognition error at: '```\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,85,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,86,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,89,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,90,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,93,token recognition error at: '#DEFAULT#\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,94,token recognition error at: 't-IRR-region--hideHeader js-addHiddenHeadingRoleDesc\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,95,token recognition error at: ']\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,96,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,97,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,99,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,100,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,103,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,104,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,105,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,107,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,109,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,110,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,112,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,113,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,115,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,116,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,121,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,124,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,126,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,127,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,128,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,129,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,131,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,133,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,134,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,136,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,137,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,139,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,140,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,141,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,142,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,144,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,146,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,147,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,149,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,150,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,152,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,153,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,154,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,155,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,157,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,159,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,160,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,162,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,163,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,165,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,166,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,167,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,168,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,170,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,172,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,173,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,175,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,176,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,178,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,179,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,181,token recognition error at: '```html\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,182,token recognition error at: '<span '
+apex-source/pages/p00002-sac-chamados-search.apx,182,"token recognition error at: 'class=""'"
+apex-source/pages/p00002-sac-chamados-search.apx,182,"token recognition error at: 'u-pill #SENTIMENTO_CSS#""'"
+apex-source/pages/p00002-sac-chamados-search.apx,182,token recognition error at: '>#SENTIMENTO#</span>\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,183,token recognition error at: '```\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,184,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,185,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,186,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,187,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,189,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,191,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,192,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,194,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,195,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,197,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,198,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,199,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,200,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,202,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,204,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,205,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,207,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,208,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,210,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,211,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,213,token recognition error at: '```html\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,214,token recognition error at: '<span '
+apex-source/pages/p00002-sac-chamados-search.apx,214,"token recognition error at: 'class=""'"
+apex-source/pages/p00002-sac-chamados-search.apx,214,"token recognition error at: 'u-pill #URGENCIA_CSS#""'"
+apex-source/pages/p00002-sac-chamados-search.apx,214,token recognition error at: '>#URGENCIA#</span>\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,215,token recognition error at: '```\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,216,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,217,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,218,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,219,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,221,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,223,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,224,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,226,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,227,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,229,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,230,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,231,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,232,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,234,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,236,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,237,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,239,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,240,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,242,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,243,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,244,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,245,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,247,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,249,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,250,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,252,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,253,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,255,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,256,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,257,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,258,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,260,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,262,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,263,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,265,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,266,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,268,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,269,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,271,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,272,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,273,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,274,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,275,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,278,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,282,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,283,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,287,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,288,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,293,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,295,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,296,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,297,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,298,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,300,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,302,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,303,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,307,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,308,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,310,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,313,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,314,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,317,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,318,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,319,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,320,token recognition error at: '\r\n'
+apex-source/pages/p00002-sac-chamados-search.apx,2,"Invalid token: name: Fila de Atendimento
+"
+apex-source/pages/p00002-sac-chamados-search.apx,6,"Invalid token: pageTemplate: @/standard
+"
+apex-source/pages/p00002-sac-chamados-search.apx,10,"Invalid token: cursorFocus: doNotFocusCursor
+"
+apex-source/pages/p00002-sac-chamados-search.apx,13,"Invalid token: pageAccessProtection: argumentsMustHaveChecksum
+"
+apex-source/pages/p00002-sac-chamados-search.apx,18,"Invalid token: name: Breadcrumb
+"
+apex-source/pages/p00002-sac-chamados-search.apx,21,"Invalid token: breadcrumb: @breadcrumb
+"
+apex-source/pages/p00002-sac-chamados-search.apx,24,"Invalid token: sequence: 10
+"
+apex-source/pages/p00002-sac-chamados-search.apx,28,"Invalid token: template: @/title-bar
+"
+apex-source/pages/p00002-sac-chamados-search.apx,35,"Invalid token: breadcrumbTemplate: @/breadcrumb
+"
+apex-source/pages/p00002-sac-chamados-search.apx,41,"Invalid token: name: Fila de Atendimento
+"
+apex-source/pages/p00002-sac-chamados-search.apx,44,"Invalid token: location: localDatabase
+"
+apex-source/pages/p00002-sac-chamados-search.apx,87,"Invalid token: sequence: 10
+"
+apex-source/pages/p00002-sac-chamados-search.apx,91,"Invalid token: template: @/interactive-report
+"
+apex-source/pages/p00002-sac-chamados-search.apx,98,"Invalid token: type: rowRangesXToY
+"
+apex-source/pages/p00002-sac-chamados-search.apx,101,"Invalid token: whenNoDataFound: Nenhum chamado encontrado.
+"
+apex-source/pages/p00002-sac-chamados-search.apx,106,"Invalid token: type: link
+"
+apex-source/pages/p00002-sac-chamados-search.apx,108,"Invalid token: heading: Ação
+"
+apex-source/pages/p00002-sac-chamados-search.apx,111,"Invalid token: sequence: 0
+"
+apex-source/pages/p00002-sac-chamados-search.apx,114,"Invalid token: dataType: NUMBER
+"
+apex-source/pages/p00002-sac-chamados-search.apx,117,"Invalid token: target: {
+"
+apex-source/pages/p00002-sac-chamados-search.apx,122,"Invalid token: clearCache: 4
+"
+apex-source/pages/p00002-sac-chamados-search.apx,124,Invalid token: }
+apex-source/pages/p00002-sac-chamados-search.apx,126,Invalid token: }
+apex-source/pages/p00002-sac-chamados-search.apx,130,"Invalid token: type: plainText
+"
+apex-source/pages/p00002-sac-chamados-search.apx,132,"Invalid token: heading: Cliente
+"
+apex-source/pages/p00002-sac-chamados-search.apx,135,"Invalid token: sequence: 10
+"
+apex-source/pages/p00002-sac-chamados-search.apx,138,"Invalid token: dataType: STRING
+"
+apex-source/pages/p00002-sac-chamados-search.apx,143,"Invalid token: type: plainText
+"
+apex-source/pages/p00002-sac-chamados-search.apx,145,"Invalid token: heading: Categoria
+"
+apex-source/pages/p00002-sac-chamados-search.apx,148,"Invalid token: sequence: 20
+"
+apex-source/pages/p00002-sac-chamados-search.apx,151,"Invalid token: dataType: STRING
+"
+apex-source/pages/p00002-sac-chamados-search.apx,156,"Invalid token: type: plainText
+"
+apex-source/pages/p00002-sac-chamados-search.apx,158,"Invalid token: heading: Resumo da IA
+"
+apex-source/pages/p00002-sac-chamados-search.apx,161,"Invalid token: sequence: 30
+"
+apex-source/pages/p00002-sac-chamados-search.apx,164,"Invalid token: dataType: STRING
+"
+apex-source/pages/p00002-sac-chamados-search.apx,169,"Invalid token: type: plainText
+"
+apex-source/pages/p00002-sac-chamados-search.apx,171,"Invalid token: heading: Sentimento
+"
+apex-source/pages/p00002-sac-chamados-search.apx,174,"Invalid token: sequence: 40
+"
+apex-source/pages/p00002-sac-chamados-search.apx,177,"Invalid token: dataType: STRING
+"
+apex-source/pages/p00002-sac-chamados-search.apx,180,"Invalid token: htmlExpression:
+"
+apex-source/pages/p00002-sac-chamados-search.apx,188,"Invalid token: type: hidden
+"
+apex-source/pages/p00002-sac-chamados-search.apx,190,"Invalid token: heading: Classe do sentimento
+"
+apex-source/pages/p00002-sac-chamados-search.apx,193,"Invalid token: sequence: 45
+"
+apex-source/pages/p00002-sac-chamados-search.apx,196,"Invalid token: dataType: STRING
+"
+apex-source/pages/p00002-sac-chamados-search.apx,201,"Invalid token: type: plainText
+"
+apex-source/pages/p00002-sac-chamados-search.apx,203,"Invalid token: heading: Urgência
+"
+apex-source/pages/p00002-sac-chamados-search.apx,206,"Invalid token: sequence: 50
+"
+apex-source/pages/p00002-sac-chamados-search.apx,209,"Invalid token: dataType: STRING
+"
+apex-source/pages/p00002-sac-chamados-search.apx,212,"Invalid token: htmlExpression:
+"
+apex-source/pages/p00002-sac-chamados-search.apx,220,"Invalid token: type: hidden
+"
+apex-source/pages/p00002-sac-chamados-search.apx,222,"Invalid token: heading: Classe da urgência
+"
+apex-source/pages/p00002-sac-chamados-search.apx,225,"Invalid token: sequence: 55
+"
+apex-source/pages/p00002-sac-chamados-search.apx,228,"Invalid token: dataType: STRING
+"
+apex-source/pages/p00002-sac-chamados-search.apx,233,"Invalid token: type: plainText
+"
+apex-source/pages/p00002-sac-chamados-search.apx,235,"Invalid token: heading: SLA
+"
+apex-source/pages/p00002-sac-chamados-search.apx,238,"Invalid token: sequence: 60
+"
+apex-source/pages/p00002-sac-chamados-search.apx,241,"Invalid token: dataType: STRING
+"
+apex-source/pages/p00002-sac-chamados-search.apx,246,"Invalid token: type: plainText
+"
+apex-source/pages/p00002-sac-chamados-search.apx,248,"Invalid token: heading: Status
+"
+apex-source/pages/p00002-sac-chamados-search.apx,251,"Invalid token: sequence: 70
+"
+apex-source/pages/p00002-sac-chamados-search.apx,254,"Invalid token: dataType: STRING
+"
+apex-source/pages/p00002-sac-chamados-search.apx,259,"Invalid token: type: plainText
+"
+apex-source/pages/p00002-sac-chamados-search.apx,261,"Invalid token: heading: Criado em
+"
+apex-source/pages/p00002-sac-chamados-search.apx,264,"Invalid token: sequence: 80
+"
+apex-source/pages/p00002-sac-chamados-search.apx,267,"Invalid token: dataType: DATE
+"
+apex-source/pages/p00002-sac-chamados-search.apx,270,"Invalid token: formatMask: DD/MM/YYYY HH24:MI
+"
+apex-source/pages/p00002-sac-chamados-search.apx,46,Invalid property (specified property has to have a value): sqlQuery
+apex-source/pages/p00001-home.apx,1,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,5,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,8,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,9,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,11,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,12,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,15,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,16,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,17,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,20,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,23,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,24,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,27,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,28,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,30,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,31,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,32,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,33,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,36,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,40,token recognition error at: '```sql\r\n'
+apex-source/pages/p00001-home.apx,41,token recognition error at: 'SELECT 1 A'
+apex-source/pages/p00001-home.apx,41,"token recognition error at: 'S ORDEM,\r\n'"
+apex-source/pages/p00001-home.apx,42,token recognition error at: ''Total '
+apex-source/pages/p00001-home.apx,42,token recognition error at: 'de chamados' A'
+apex-source/pages/p00001-home.apx,42,"token recognition error at: 'S METRICA,\r\n'"
+apex-source/pages/p00001-home.apx,43,token recognition error at: 'COUNT(*) '
+apex-source/pages/p00001-home.apx,43,"token recognition error at: 'AS VALOR,\r\n'"
+apex-source/pages/p00001-home.apx,44,token recognition error at: ''Chamados '
+apex-source/pages/p00001-home.apx,44,token recognition error at: 'registrados' '
+apex-source/pages/p00001-home.apx,44,token recognition error at: 'AS DETALHE\r\n'
+apex-source/pages/p00001-home.apx,45,token recognition error at: 'FROM sac_chamados\r\n'
+apex-source/pages/p00001-home.apx,46,token recognition error at: 'UNION ALL\r\n'
+apex-source/pages/p00001-home.apx,47,"token recognition error at: 'SELECT 2,\r\n'"
+apex-source/pages/p00001-home.apx,48,token recognition error at: ''Em '
+apex-source/pages/p00001-home.apx,48,"token recognition error at: 'aberto',\r\n'"
+apex-source/pages/p00001-home.apx,49,token recognition error at: 'COUNT(CASE WHEN s'
+apex-source/pages/p00001-home.apx,49,token recognition error at: 'tatus = ''
+apex-source/pages/p00001-home.apx,49,token recognition error at: 'ABERTO' '
+apex-source/pages/p00001-home.apx,49,token recognition error at: 'THEN 1 E'
+apex-source/pages/p00001-home.apx,49,"token recognition error at: 'ND),\r\n'"
+apex-source/pages/p00001-home.apx,50,token recognition error at: ''Aguardando '
+apex-source/pages/p00001-home.apx,50,token recognition error at: 'atendimento'\r\n'
+apex-source/pages/p00001-home.apx,51,token recognition error at: 'FROM sac_chamados\r\n'
+apex-source/pages/p00001-home.apx,52,token recognition error at: 'UNION ALL\r\n'
+apex-source/pages/p00001-home.apx,53,"token recognition error at: 'SELECT 3,\r\n'"
+apex-source/pages/p00001-home.apx,54,token recognition error at: ''Críticos '
+apex-source/pages/p00001-home.apx,54,"token recognition error at: 'pendentes',\r\n'"
+apex-source/pages/p00001-home.apx,55,token recognition error at: 'COUNT(CASE WHEN u'
+apex-source/pages/p00001-home.apx,55,"token recognition error at: ''ALTA', '"
+apex-source/pages/p00001-home.apx,55,token recognition error at: ''CRITICA') '
+apex-source/pages/p00001-home.apx,55,token recognition error at: 'AND status ='
+apex-source/pages/p00001-home.apx,55,token recognition error at: ''ABERTO' '
+apex-source/pages/p00001-home.apx,55,token recognition error at: 'THEN 1 E'
+apex-source/pages/p00001-home.apx,55,"token recognition error at: 'ND),\r\n'"
+apex-source/pages/p00001-home.apx,56,token recognition error at: ''Alta '
+apex-source/pages/p00001-home.apx,56,"token recognition error at: 'ou crítica, a'"
+apex-source/pages/p00001-home.apx,56,token recognition error at: 'inda abertos'\r\n'
+apex-source/pages/p00001-home.apx,57,token recognition error at: 'FROM sac_chamados\r\n'
+apex-source/pages/p00001-home.apx,58,token recognition error at: 'UNION ALL\r\n'
+apex-source/pages/p00001-home.apx,59,"token recognition error at: 'SELECT 4,\r\n'"
+apex-source/pages/p00001-home.apx,60,token recognition error at: ''Clientes '
+apex-source/pages/p00001-home.apx,60,"token recognition error at: 'irritados',\r\n'"
+apex-source/pages/p00001-home.apx,61,token recognition error at: 'COUNT(CASE WHEN s'
+apex-source/pages/p00001-home.apx,61,token recognition error at: 'entimento = ''
+apex-source/pages/p00001-home.apx,61,token recognition error at: 'IRRITADO' '
+apex-source/pages/p00001-home.apx,61,token recognition error at: 'THEN 1 E'
+apex-source/pages/p00001-home.apx,61,"token recognition error at: 'ND),\r\n'"
+apex-source/pages/p00001-home.apx,62,token recognition error at: ''Sentimento '
+apex-source/pages/p00001-home.apx,62,token recognition error at: 'irritado'\r\n'
+apex-source/pages/p00001-home.apx,63,token recognition error at: 'FROM sac_chamados\r\n'
+apex-source/pages/p00001-home.apx,64,token recognition error at: 'ORDER BY O'
+apex-source/pages/p00001-home.apx,64,token recognition error at: 'RDEM\r\n'
+apex-source/pages/p00001-home.apx,65,token recognition error at: '```\r\n'
+apex-source/pages/p00001-home.apx,66,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,67,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,70,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,71,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,74,token recognition error at: '#DEFAULT#\r\n'
+apex-source/pages/p00001-home.apx,75,token recognition error at: 't-Cards--4cols\r\n'
+apex-source/pages/p00001-home.apx,76,token recognition error at: 't-Cards--animColorFill\r\n'
+apex-source/pages/p00001-home.apx,77,token recognition error at: ']\r\n'
+apex-source/pages/p00001-home.apx,78,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,79,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,81,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,82,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,84,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,85,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,87,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,88,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,90,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,91,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,92,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,93,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,96,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,100,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,101,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,104,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,105,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,107,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,108,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,110,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,112,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,113,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,116,token recognition error at: '```sql\r\n'
+apex-source/pages/p00001-home.apx,117,"token recognition error at: 'SELECT NVL(sentimento, ''"
+apex-source/pages/p00001-home.apx,117,token recognition error at: 'NÃO '
+apex-source/pages/p00001-home.apx,117,token recognition error at: 'CLASSIFICADO') '
+apex-source/pages/p00001-home.apx,117,"token recognition error at: 'AS LABEL,\r\n'"
+apex-source/pages/p00001-home.apx,118,token recognition error at: 'COUNT(*) '
+apex-source/pages/p00001-home.apx,118,token recognition error at: 'AS VALUE\r\n'
+apex-source/pages/p00001-home.apx,119,token recognition error at: 'FROM sac_chamados\r\n'
+apex-source/pages/p00001-home.apx,120,token recognition error at: 'GROUP BY N'
+apex-source/pages/p00001-home.apx,120,"token recognition error at: 'VL(sentimento, '"
+apex-source/pages/p00001-home.apx,120,token recognition error at: ''NÃO '
+apex-source/pages/p00001-home.apx,120,token recognition error at: 'CLASSIFICADO')\r\n'
+apex-source/pages/p00001-home.apx,121,token recognition error at: 'ORDER BY L'
+apex-source/pages/p00001-home.apx,121,token recognition error at: 'ABEL\r\n'
+apex-source/pages/p00001-home.apx,122,token recognition error at: '```\r\n'
+apex-source/pages/p00001-home.apx,123,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,124,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,127,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,128,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,129,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,130,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,131,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,134,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,138,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,139,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,142,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,143,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,145,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,146,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,148,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,150,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,151,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,154,token recognition error at: '```sql\r\n'
+apex-source/pages/p00001-home.apx,155,"token recognition error at: 'SELECT NVL(urgencia, ''"
+apex-source/pages/p00001-home.apx,155,token recognition error at: 'NÃO '
+apex-source/pages/p00001-home.apx,155,token recognition error at: 'CLASSIFICADA') '
+apex-source/pages/p00001-home.apx,155,"token recognition error at: 'AS LABEL,\r\n'"
+apex-source/pages/p00001-home.apx,156,token recognition error at: 'COUNT(*) '
+apex-source/pages/p00001-home.apx,156,token recognition error at: 'AS VALUE\r\n'
+apex-source/pages/p00001-home.apx,157,token recognition error at: 'FROM sac_chamados\r\n'
+apex-source/pages/p00001-home.apx,158,token recognition error at: 'GROUP BY N'
+apex-source/pages/p00001-home.apx,158,"token recognition error at: 'VL(urgencia, '"
+apex-source/pages/p00001-home.apx,158,token recognition error at: ''NÃO '
+apex-source/pages/p00001-home.apx,158,token recognition error at: 'CLASSIFICADA')\r\n'
+apex-source/pages/p00001-home.apx,159,token recognition error at: 'ORDER BY C'
+apex-source/pages/p00001-home.apx,159,"token recognition error at: 'ASE NVL(urgencia, ''"
+apex-source/pages/p00001-home.apx,159,token recognition error at: 'NÃO '
+apex-source/pages/p00001-home.apx,159,token recognition error at: 'CLASSIFICADA')\r\n'
+apex-source/pages/p00001-home.apx,160,token recognition error at: 'WHEN 'CRITICA' T'
+apex-source/pages/p00001-home.apx,160,token recognition error at: 'HEN 1\r\n'
+apex-source/pages/p00001-home.apx,161,token recognition error at: 'WHEN 'ALTA' T'
+apex-source/pages/p00001-home.apx,161,token recognition error at: 'HEN 2\r\n'
+apex-source/pages/p00001-home.apx,162,token recognition error at: 'WHEN 'MEDIA' T'
+apex-source/pages/p00001-home.apx,162,token recognition error at: 'HEN 3\r\n'
+apex-source/pages/p00001-home.apx,163,token recognition error at: 'WHEN 'BAIXA' T'
+apex-source/pages/p00001-home.apx,163,token recognition error at: 'HEN 4\r\n'
+apex-source/pages/p00001-home.apx,164,token recognition error at: 'ELSE 5\r\n'
+apex-source/pages/p00001-home.apx,165,token recognition error at: 'END\r\n'
+apex-source/pages/p00001-home.apx,166,token recognition error at: '```\r\n'
+apex-source/pages/p00001-home.apx,167,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,168,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,171,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,172,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,173,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,174,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,175,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,178,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,181,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,182,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,185,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,186,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,188,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,189,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,191,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,193,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,194,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,197,token recognition error at: '```sql\r\n'
+apex-source/pages/p00001-home.apx,198,"token recognition error at: 'SELECT NVL(categoria, ''"
+apex-source/pages/p00001-home.apx,198,token recognition error at: 'SEM CATEGORIA') A'
+apex-source/pages/p00001-home.apx,198,"token recognition error at: 'S LABEL,\r\n'"
+apex-source/pages/p00001-home.apx,199,token recognition error at: 'COUNT(*) '
+apex-source/pages/p00001-home.apx,199,token recognition error at: 'AS VALUE\r\n'
+apex-source/pages/p00001-home.apx,200,token recognition error at: 'FROM sac_chamados\r\n'
+apex-source/pages/p00001-home.apx,201,token recognition error at: 'GROUP BY N'
+apex-source/pages/p00001-home.apx,201,"token recognition error at: 'VL(categoria, '"
+apex-source/pages/p00001-home.apx,201,token recognition error at: ''SEM '
+apex-source/pages/p00001-home.apx,201,token recognition error at: 'CATEGORIA')\r\n'
+apex-source/pages/p00001-home.apx,202,token recognition error at: 'ORDER BY V'
+apex-source/pages/p00001-home.apx,202,"token recognition error at: 'ALUE DESC, L'"
+apex-source/pages/p00001-home.apx,202,token recognition error at: 'ABEL\r\n'
+apex-source/pages/p00001-home.apx,203,token recognition error at: '```\r\n'
+apex-source/pages/p00001-home.apx,204,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,205,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,208,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,209,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,210,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,211,token recognition error at: '\r\n'
+apex-source/pages/p00001-home.apx,2,"Invalid token: name: Dashboard Executivo
+"
+apex-source/pages/p00001-home.apx,6,"Invalid token: pageTemplate: @/standard
+"
+apex-source/pages/p00001-home.apx,10,"Invalid token: cursorFocus: doNotFocusCursor
+"
+apex-source/pages/p00001-home.apx,13,"Invalid token: pageAccessProtection: argumentsMustHaveChecksum
+"
+apex-source/pages/p00001-home.apx,18,"Invalid token: name: Smart SAC AI
+"
+apex-source/pages/p00001-home.apx,21,"Invalid token: sequence: 10
+"
+apex-source/pages/p00001-home.apx,25,"Invalid token: template: @/hero
+"
+apex-source/pages/p00001-home.apx,29,"Invalid token: fileUrl: #APP_FILES#icons/app-icon-512.png
+"
+apex-source/pages/p00001-home.apx,34,"Invalid token: name: Indicadores principais
+"
+apex-source/pages/p00001-home.apx,37,"Invalid token: location: localDatabase
+"
+apex-source/pages/p00001-home.apx,55,Invalid token: rgencia IN (
+apex-source/pages/p00001-home.apx,66,Invalid token: }
+apex-source/pages/p00001-home.apx,68,"Invalid token: sequence: 10
+"
+apex-source/pages/p00001-home.apx,72,"Invalid token: template: @/cards-container
+"
+apex-source/pages/p00001-home.apx,80,"Invalid token: primaryKeyColumn1: ORDEM
+"
+apex-source/pages/p00001-home.apx,83,"Invalid token: column: METRICA
+"
+apex-source/pages/p00001-home.apx,86,"Invalid token: column: VALOR
+"
+apex-source/pages/p00001-home.apx,89,"Invalid token: column: DETALHE
+"
+apex-source/pages/p00001-home.apx,94,"Invalid token: name: Chamados por sentimento
+"
+apex-source/pages/p00001-home.apx,97,"Invalid token: sequence: 20
+"
+apex-source/pages/p00001-home.apx,102,"Invalid token: template: @/standard
+"
+apex-source/pages/p00001-home.apx,106,"Invalid token: type: donut
+"
+apex-source/pages/p00001-home.apx,109,"Invalid token: name: Chamados por sentimento
+"
+apex-source/pages/p00001-home.apx,111,"Invalid token: sequence: 10
+"
+apex-source/pages/p00001-home.apx,114,"Invalid token: type: sqlQuery
+"
+apex-source/pages/p00001-home.apx,125,"Invalid token: label: LABEL
+"
+apex-source/pages/p00001-home.apx,132,"Invalid token: name: Chamados por urgência
+"
+apex-source/pages/p00001-home.apx,135,"Invalid token: sequence: 30
+"
+apex-source/pages/p00001-home.apx,140,"Invalid token: template: @/standard
+"
+apex-source/pages/p00001-home.apx,144,"Invalid token: type: bar
+"
+apex-source/pages/p00001-home.apx,147,"Invalid token: name: Chamados por urgência
+"
+apex-source/pages/p00001-home.apx,149,"Invalid token: sequence: 10
+"
+apex-source/pages/p00001-home.apx,152,"Invalid token: type: sqlQuery
+"
+apex-source/pages/p00001-home.apx,169,"Invalid token: label: LABEL
+"
+apex-source/pages/p00001-home.apx,176,"Invalid token: name: Chamados por categoria
+"
+apex-source/pages/p00001-home.apx,179,"Invalid token: sequence: 40
+"
+apex-source/pages/p00001-home.apx,183,"Invalid token: template: @/standard
+"
+apex-source/pages/p00001-home.apx,187,"Invalid token: type: bar
+"
+apex-source/pages/p00001-home.apx,190,"Invalid token: name: Chamados por categoria
+"
+apex-source/pages/p00001-home.apx,192,"Invalid token: sequence: 10
+"
+apex-source/pages/p00001-home.apx,195,"Invalid token: type: sqlQuery
+"
+apex-source/pages/p00001-home.apx,206,"Invalid token: label: LABEL
+"
+apex-source/pages/p00001-home.apx,212,Invalid token: <EOF>
+apex-source/pages/p00001-home.apx,39,Invalid property (specified property has to have a value): sqlQuery
+apex-source/pages/p00001-home.apx,55,Component: rgencia IN not found
+apex-source/pages/p00003-sac-chamados-report.apx,1,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,5,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,9,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,10,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,12,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,13,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,16,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,17,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,20,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,21,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,22,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,25,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,28,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,29,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,32,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,33,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,34,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,35,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,38,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,41,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,42,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,45,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,46,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,47,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,48,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,50,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,52,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,53,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,57,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,58,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,62,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,63,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,66,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,67,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,68,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,69,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,71,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,73,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,74,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,78,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,79,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,83,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,84,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,86,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,87,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,88,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,89,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,91,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,93,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,94,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,98,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,99,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,104,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,105,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,107,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,108,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,110,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,111,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,112,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,113,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,116,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,120,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,121,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,124,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,125,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,127,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,128,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,130,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,132,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,133,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,134,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,135,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,136,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,139,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,143,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,144,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,148,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,149,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,151,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,152,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,153,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,154,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,157,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,159,token recognition error at: '```plsql\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,160,token recognition error at: 'BEGIN\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,161,token recognition error at: 'IF :P3_CLIENTE_NOME I'
+apex-source/pages/p00003-sac-chamados-report.apx,161,token recognition error at: 'S NULL O'
+apex-source/pages/p00003-sac-chamados-report.apx,161,token recognition error at: 'R :P3_MENSAGEM I'
+apex-source/pages/p00003-sac-chamados-report.apx,161,token recognition error at: 'S NULL T'
+apex-source/pages/p00003-sac-chamados-report.apx,161,token recognition error at: 'HEN\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,162,"token recognition error at: 'raise_application_error(-20001, '"
+apex-source/pages/p00003-sac-chamados-report.apx,162,token recognition error at: ''Informe '
+apex-source/pages/p00003-sac-chamados-report.apx,162,token recognition error at: 'o nome d'
+apex-source/pages/p00003-sac-chamados-report.apx,162,token recognition error at: 'o cliente e'
+apex-source/pages/p00003-sac-chamados-report.apx,162,token recognition error at: 'a mensagem.');\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,163,token recognition error at: 'END IF;\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,164,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,165,token recognition error at: 'pkg_sac_ia.registrar_e_analisar(\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,166,token recognition error at: 'p_cliente_nome  => :'
+apex-source/pages/p00003-sac-chamados-report.apx,166,"token recognition error at: 'P3_CLIENTE_NOME,\r\n'"
+apex-source/pages/p00003-sac-chamados-report.apx,167,token recognition error at: 'p_cliente_email => :'
+apex-source/pages/p00003-sac-chamados-report.apx,167,"token recognition error at: 'P3_CLIENTE_EMAIL,\r\n'"
+apex-source/pages/p00003-sac-chamados-report.apx,168,token recognition error at: 'p_mensagem      => :'
+apex-source/pages/p00003-sac-chamados-report.apx,168,token recognition error at: 'P3_MENSAGEM\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,169,token recognition error at: ';\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,170,token recognition error at: 'END;\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,171,token recognition error at: '```\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,172,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,173,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,176,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,177,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,179,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,180,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,181,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,182,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,185,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,187,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,188,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,191,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,192,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,193,token recognition error at: '\r\n'
+apex-source/pages/p00003-sac-chamados-report.apx,2,"Invalid token: name: Novo Chamado
+"
+apex-source/pages/p00003-sac-chamados-report.apx,6,"Invalid token: pageMode: modalDialog
+"
+apex-source/pages/p00003-sac-chamados-report.apx,11,"Invalid token: chained: false
+"
+apex-source/pages/p00003-sac-chamados-report.apx,14,"Invalid token: cursorFocus: doNotFocusCursor
+"
+apex-source/pages/p00003-sac-chamados-report.apx,18,"Invalid token: pageAccessProtection: argumentsMustHaveChecksum
+"
+apex-source/pages/p00003-sac-chamados-report.apx,23,"Invalid token: name: Dados do chamado
+"
+apex-source/pages/p00003-sac-chamados-report.apx,26,"Invalid token: sequence: 10
+"
+apex-source/pages/p00003-sac-chamados-report.apx,30,"Invalid token: template: @/blank-with-attributes
+"
+apex-source/pages/p00003-sac-chamados-report.apx,36,"Invalid token: name: Ações
+"
+apex-source/pages/p00003-sac-chamados-report.apx,39,"Invalid token: sequence: 20
+"
+apex-source/pages/p00003-sac-chamados-report.apx,43,"Invalid token: template: @/buttons-container
+"
+apex-source/pages/p00003-sac-chamados-report.apx,49,"Invalid token: type: textField
+"
+apex-source/pages/p00003-sac-chamados-report.apx,51,"Invalid token: label: Nome do cliente
+"
+apex-source/pages/p00003-sac-chamados-report.apx,54,"Invalid token: sequence: 10
+"
+apex-source/pages/p00003-sac-chamados-report.apx,59,"Invalid token: template: @/required-floating
+"
+apex-source/pages/p00003-sac-chamados-report.apx,64,"Invalid token: valueRequired: true
+"
+apex-source/pages/p00003-sac-chamados-report.apx,70,"Invalid token: type: textField
+"
+apex-source/pages/p00003-sac-chamados-report.apx,72,"Invalid token: label: E-mail do cliente
+"
+apex-source/pages/p00003-sac-chamados-report.apx,75,"Invalid token: sequence: 20
+"
+apex-source/pages/p00003-sac-chamados-report.apx,80,"Invalid token: template: @/optional-floating
+"
+apex-source/pages/p00003-sac-chamados-report.apx,85,"Invalid token: maxLength: 150
+"
+apex-source/pages/p00003-sac-chamados-report.apx,90,"Invalid token: type: textarea
+"
+apex-source/pages/p00003-sac-chamados-report.apx,92,"Invalid token: label: Mensagem do cliente
+"
+apex-source/pages/p00003-sac-chamados-report.apx,95,"Invalid token: sequence: 30
+"
+apex-source/pages/p00003-sac-chamados-report.apx,100,"Invalid token: template: @/required-floating
+"
+apex-source/pages/p00003-sac-chamados-report.apx,106,"Invalid token: valueRequired: true
+"
+apex-source/pages/p00003-sac-chamados-report.apx,109,"Invalid token: dataType: clob
+"
+apex-source/pages/p00003-sac-chamados-report.apx,114,"Invalid token: buttonName: CANCEL
+"
+apex-source/pages/p00003-sac-chamados-report.apx,117,"Invalid token: sequence: 10
+"
+apex-source/pages/p00003-sac-chamados-report.apx,122,"Invalid token: buttonTemplate: @/text
+"
+apex-source/pages/p00003-sac-chamados-report.apx,126,"Invalid token: action: triggerAction
+"
+apex-source/pages/p00003-sac-chamados-report.apx,129,"Invalid token: action: cancelDialog
+"
+apex-source/pages/p00003-sac-chamados-report.apx,131,"Invalid token: sequence: 10
+"
+apex-source/pages/p00003-sac-chamados-report.apx,137,"Invalid token: buttonName: SEND
+"
+apex-source/pages/p00003-sac-chamados-report.apx,140,"Invalid token: sequence: 20
+"
+apex-source/pages/p00003-sac-chamados-report.apx,145,"Invalid token: buttonTemplate: @/text
+"
+apex-source/pages/p00003-sac-chamados-report.apx,150,"Invalid token: action: submitPage
+"
+apex-source/pages/p00003-sac-chamados-report.apx,155,"Invalid token: name: Registrar e analisar chamado
+"
+apex-source/pages/p00003-sac-chamados-report.apx,158,"Invalid token: plsqlCode:
+"
+apex-source/pages/p00003-sac-chamados-report.apx,169,Invalid token: )
+apex-source/pages/p00003-sac-chamados-report.apx,172,Invalid token: }
+apex-source/pages/p00003-sac-chamados-report.apx,175,"Invalid token: point: afterSubmit
+"
+apex-source/pages/p00003-sac-chamados-report.apx,176,Invalid token: }
+apex-source/pages/p00003-sac-chamados-report.apx,179,Invalid token: }
+apex-source/pages/p00003-sac-chamados-report.apx,183,"Invalid token: name: Close Dialog
+"
+apex-source/pages/p00003-sac-chamados-report.apx,186,"Invalid token: sequence: 90
+"
+apex-source/pages/p00003-sac-chamados-report.apx,189,"Invalid token: type: requestIsContainedInValue
+"
+apex-source/pages/p00003-sac-chamados-report.apx,7,Invalid property: dialogTemplate
+apex-source/pages/p00002-sac-chamados-search.apx,29,Invalid property: templateOptions
+apex-source/pages/p00002-sac-chamados-search.apx,36,Invalid property: templateOptions
+apex-source/pages/p00002-sac-chamados-search.apx,123,Invalid property: action
+apex-source/pages/p00002-sac-chamados-search.apx,92,Invalid property: templateOptions
+apex-source/pages/p00001-home.apx,26,Invalid property: templateOptions
+apex-source/pages/p00003-sac-chamados-report.apx,31,Invalid property: templateOptions
+apex-source/pages/p00003-sac-chamados-report.apx,44,Invalid property: templateOptions
+apex-source/pages/p00004-sac-chamados.apx,75,Invalid property: width
+apex-source/pages/p00004-sac-chamados.apx,100,Invalid property: width
+apex-source/pages/p00004-sac-chamados.apx,125,Invalid property: width
+apex-source/pages/p00004-sac-chamados.apx,150,Invalid property: width
+apex-source/pages/p00004-sac-chamados.apx,175,Invalid property: width
+apex-source/pages/p00004-sac-chamados.apx,219,Invalid property: width
+apex-source/pages/p00004-sac-chamados.apx,220,Invalid property: height
+apex-source/pages/p00004-sac-chamados.apx,276,Invalid property: width
+apex-source/pages/p00004-sac-chamados.apx,277,Invalid property: height
+apex-source/pages/p00004-sac-chamados.apx,302,Invalid property: width
+apex-source/pages/p00004-sac-chamados.apx,327,Invalid property: width
+apex-source/pages/p00004-sac-chamados.apx,352,Invalid property: width
+apex-source/pages/p00004-sac-chamados.apx,377,Invalid property: width
+apex-source/pages/p00004-sac-chamados.apx,378,Invalid property: height
+apex-source/pages/p00004-sac-chamados.apx,403,Invalid property: width
+apex-source/pages/p00003-sac-chamados-report.apx,60,Invalid property: templateOptions
+apex-source/pages/p00003-sac-chamados-report.apx,61,Invalid property: width
+apex-source/pages/p00003-sac-chamados-report.apx,65,Invalid property: maxLength
+apex-source/pages/p00003-sac-chamados-report.apx,81,Invalid property: templateOptions
+apex-source/pages/p00003-sac-chamados-report.apx,82,Invalid property: width
+apex-source/pages/p00003-sac-chamados-report.apx,101,Invalid property: templateOptions
+apex-source/pages/p00003-sac-chamados-report.apx,102,Invalid property: width
+apex-source/pages/p00003-sac-chamados-report.apx,103,Invalid property: height
+apex-source/pages/p00003-sac-chamados-report.apx,190,Invalid property: value
+apex-source/pages/p00002-sac-chamados-search.apx,118,Invalid property: page
+apex-source/pages/p00002-sac-chamados-search.apx,119,Invalid property: items
+apex-source/pages/p00002-sac-chamados-search.apx,120,Invalid property: P4_ID
+apex-source/pages/p00001-home.apx,115,Invalid property: sqlQuery
+apex-source/pages/p00001-home.apx,126,Invalid property: value
+apex-source/pages/p00001-home.apx,153,Invalid property: sqlQuery
+apex-source/pages/p00001-home.apx,170,Invalid property: value
+apex-source/pages/p00001-home.apx,196,Invalid property: sqlQuery
+apex-source/pages/p00001-home.apx,207,Invalid property: value
+apex-source/pages/p00002-sac-chamados-search.apx,1,Missing required parameter (1): identification - name (string)
+apex-source/pages/p00002-sac-chamados-search.apx,1,Missing required parameter (11): appearance - pageTemplate (string)
+apex-source/pages/p00001-home.apx,1,Missing required parameter (1): identification - name (string)
+apex-source/pages/p00001-home.apx,1,Missing required parameter (11): appearance - pageTemplate (string)
+apex-source/pages/p00003-sac-chamados-report.apx,1,Missing required parameter (1): identification - name (string)
+apex-source/pages/p00003-sac-chamados-report.apx,1,Missing required parameter (11): appearance - pageTemplate (string)
+apex-source/pages/p00002-sac-chamados-search.apx,17,Missing required parameter (1): identification - name (string)
+apex-source/pages/p00002-sac-chamados-search.apx,17,Missing required parameter (385): source - breadcrumb (string)
+apex-source/pages/p00002-sac-chamados-search.apx,17,Missing required parameter (97): layout - sequence (number)
+apex-source/pages/p00002-sac-chamados-search.apx,40,Missing required parameter (1): identification - name (string)
+apex-source/pages/p00002-sac-chamados-search.apx,40,Missing required parameter (964): source - sqlQuery (string)
+apex-source/pages/p00002-sac-chamados-search.apx,40,Missing required parameter (97): layout - sequence (number)
+apex-source/pages/p00001-home.apx,17,Missing required parameter (1): identification - name (string)
+apex-source/pages/p00001-home.apx,17,Missing required parameter (97): layout - sequence (number)
+apex-source/pages/p00001-home.apx,33,Missing required parameter (1): identification - name (string)
+apex-source/pages/p00001-home.apx,33,Missing required parameter (191): layout - slot (string)
+apex-source/pages/p00001-home.apx,33,Missing required parameter (964): source - sqlQuery (string)
+apex-source/pages/p00001-home.apx,33,Missing required parameter (97): layout - sequence (number)
+apex-source/pages/p00003-sac-chamados-report.apx,22,Missing required parameter (1): identification - name (string)
+apex-source/pages/p00003-sac-chamados-report.apx,22,Missing required parameter (97): layout - sequence (number)
+apex-source/pages/p00003-sac-chamados-report.apx,35,Missing required parameter (1): identification - name (string)
+apex-source/pages/p00003-sac-chamados-report.apx,35,Missing required parameter (97): layout - sequence (number)
+apex-source/pages/p00003-sac-chamados-report.apx,48,Missing required parameter (93): identification - type (string)
+apex-source/pages/p00003-sac-chamados-report.apx,48,Missing required parameter (97): layout - sequence (number)
+apex-source/pages/p00003-sac-chamados-report.apx,69,Missing required parameter (93): identification - type (string)
+apex-source/pages/p00003-sac-chamados-report.apx,69,Missing required parameter (97): layout - sequence (number)
+apex-source/pages/p00003-sac-chamados-report.apx,89,Missing required parameter (93): identification - type (string)
+apex-source/pages/p00003-sac-chamados-report.apx,89,Missing required parameter (97): layout - sequence (number)
+apex-source/pages/p00003-sac-chamados-report.apx,113,Missing required parameter (176): identification - buttonName (string)
+apex-source/pages/p00003-sac-chamados-report.apx,113,Missing required parameter (182): appearance - buttonTemplate (string)
+apex-source/pages/p00003-sac-chamados-report.apx,113,Missing required parameter (97): layout - sequence (number)
+apex-source/pages/p00003-sac-chamados-report.apx,136,Missing required parameter (176): identification - buttonName (string)
+apex-source/pages/p00003-sac-chamados-report.apx,136,Missing required parameter (182): appearance - buttonTemplate (string)
+apex-source/pages/p00003-sac-chamados-report.apx,136,Missing required parameter (97): layout - sequence (number)
+apex-source/pages/p00003-sac-chamados-report.apx,154,Missing required parameter (1): identification - name (string)
+apex-source/pages/p00003-sac-chamados-report.apx,154,Missing required parameter (5661): source - plsqlCode (string)
+apex-source/pages/p00003-sac-chamados-report.apx,154,Missing required parameter (60): execution - sequence (number)
+apex-source/pages/p00003-sac-chamados-report.apx,182,Missing required parameter (1): identification - name (string)
+apex-source/pages/p00003-sac-chamados-report.apx,182,Missing required parameter (60): execution - sequence (number)
+apex-source/pages/p00002-sac-chamados-search.apx,17,Missing required parameter (387): componentAppearance - breadcrumbTemplate (string)
+apex-source/pages/p00002-sac-chamados-search.apx,105,Missing required parameter (268): source - dataType (string)
+apex-source/pages/p00002-sac-chamados-search.apx,105,Missing required parameter (271): identification - type (string)
+apex-source/pages/p00002-sac-chamados-search.apx,105,Missing required parameter (272): heading - heading (string)
+apex-source/pages/p00002-sac-chamados-search.apx,105,Missing required parameter (97): layout - sequence (number)
+apex-source/pages/p00001-home.apx,108,Missing required parameter (1): identification - name (string)
+apex-source/pages/p00001-home.apx,108,Missing required parameter (60): execution - sequence (number)
+apex-source/pages/p00001-home.apx,108,Missing required parameter (899): columnMapping - label (string)
+apex-source/pages/p00001-home.apx,108,Missing required parameter (961): source - tableName (string)
+apex-source/pages/p00001-home.apx,146,Missing required parameter (1): identification - name (string)
+apex-source/pages/p00001-home.apx,146,Missing required parameter (60): execution - sequence (number)
+apex-source/pages/p00001-home.apx,146,Missing required parameter (899): columnMapping - label (string)
+apex-source/pages/p00001-home.apx,146,Missing required parameter (961): source - tableName (string)
+apex-source/pages/p00001-home.apx,189,Missing required parameter (1): identification - name (string)
+apex-source/pages/p00001-home.apx,189,Missing required parameter (60): execution - sequence (number)
+apex-source/pages/p00001-home.apx,189,Missing required parameter (899): columnMapping - label (string)
+apex-source/pages/p00001-home.apx,189,Missing required parameter (961): source - tableName (string)
+apex-source/pages/p00003-sac-chamados-report.apx,113,"Duplicated component within parent scope. For properties: 
+identification.buttonName: null"
+apex-source/pages/p00003-sac-chamados-report.apx,136,"Duplicated component within parent scope. For properties: 
+identification.buttonName: null"
+apex-source/pages/p00002-sac-chamados-search.apx,129,Component: column CLIENTE_NOME not found
+apex-source/pages/p00002-sac-chamados-search.apx,142,Component: column CATEGORIA not found
+apex-source/pages/p00002-sac-chamados-search.apx,155,Component: column RESUMO_IA not found
+apex-source/pages/p00002-sac-chamados-search.apx,168,Component: column SENTIMENTO not found
+apex-source/pages/p00002-sac-chamados-search.apx,187,Component: column SENTIMENTO_CSS not found
+apex-source/pages/p00002-sac-chamados-search.apx,200,Component: column URGENCIA not found
+apex-source/pages/p00002-sac-chamados-search.apx,219,Component: column URGENCIA_CSS not found
+apex-source/pages/p00002-sac-chamados-search.apx,232,Component: column SLA not found
+apex-source/pages/p00002-sac-chamados-search.apx,245,Component: column STATUS not found
+apex-source/pages/p00002-sac-chamados-search.apx,258,Component: column DATA_CRIACAO not found
+apex-source/pages/p00001-home.apx,93,Component: region sentimento not found
+apex-source/pages/p00001-home.apx,131,Component: region urgencia not found
+apex-source/pages/p00001-home.apx,175,Component: region categoria not found
+apex-source/pages/p00003-sac-chamados-report.apx,128,Component: triggerAction native-dialog-cancel not found

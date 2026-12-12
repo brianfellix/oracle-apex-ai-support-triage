@@ -31,15 +31,6 @@ END;
 /
 
 -- 3. Package PL/SQL que encapsula a chamada ao Gemini
-CREATE OR REPLACE PACKAGE pkg_sac_ia AS
-    PROCEDURE registrar_e_analisar (
-        p_cliente_nome  IN VARCHAR2,
-        p_cliente_email IN VARCHAR2,
-        p_mensagem      IN CLOB
-    );
-END pkg_sac_ia;
-/
-
 CREATE OR REPLACE PACKAGE BODY pkg_sac_ia AS
     PROCEDURE registrar_e_analisar (
         p_cliente_nome  IN VARCHAR2,
@@ -50,13 +41,13 @@ CREATE OR REPLACE PACKAGE BODY pkg_sac_ia AS
         l_json_resposta CLOB;
     BEGIN
         l_prompt := 'Você é um especialista em triagem de atendimento ao cliente (SAC). '
-                 || 'Analise a mensagem abaixo e responda EXCLUSIVAMENTE com um objeto JSON válido (sem blocos markdown ```json), '
+                 || 'Analise a mensagem abaixo e responda EXCLUSIVAMENTE com um objeto JSON válido em UMA ÚNICA LINHA (sem blocos markdown ```json e sem quebras de linha internas), '
                  || 'contendo exatamente estas chaves: '
                  || '{"categoria": "Financeiro|Suporte Técnico|Cancelamento|Elogio|Dúvida", '
                  || '"sentimento": "POSITIVO|NEUTRO|IRRITADO", '
                  || '"urgencia": "BAIXA|MEDIA|ALTA|CRITICA", '
                  || '"resumo_ia": "resumo curto em até 12 palavras", '
-                 || '"sugestao_resposta": "resposta empática, profissional e pronta para enviar ao cliente em português"}. '
+                 || '"sugestao_resposta": "resposta empática e profissional em português, em parágrafo único sem quebras de linha"}. '
                  || 'Cliente: ' || p_cliente_nome || '. Mensagem: ' || p_mensagem;
 
         l_json_resposta := APEX_AI.GENERATE(
@@ -64,10 +55,12 @@ CREATE OR REPLACE PACKAGE BODY pkg_sac_ia AS
             p_service_static_id => 'MINHA_IA'
         );
 
-        -- Remove eventuais marcações markdown caso o modelo envie
+        -- Limpa marcações markdown e caracteres de controle/escape inválidos para o APEX_JSON
         l_json_resposta := REPLACE(REPLACE(l_json_resposta, '```json', ''), '```', '');
+        l_json_resposta := REGEXP_REPLACE(l_json_resposta, '\\00[0-9a-fA-F]{1,2}', ' ');
+        l_json_resposta := REPLACE(REPLACE(l_json_resposta, CHR(10), ' '), CHR(13), ' ');
 
-        APEX_JSON.PARSE(l_json_resposta);
+        APEX_JSON.PARSE(TRIM(l_json_resposta));
 
         INSERT INTO sac_chamados (
             cliente_nome,
@@ -92,4 +85,5 @@ CREATE OR REPLACE PACKAGE BODY pkg_sac_ia AS
         );
     END registrar_e_analisar;
 END pkg_sac_ia;
+
 /
